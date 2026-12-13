@@ -1,0 +1,58 @@
+{
+  "brand": "AgriSphere",
+  "tagline": "Empowering Agriculture Through Intelligence",
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "farms": "Farm Management",
+    "crops": "Crop Management",
+    "diseaseDetection": "Crop Disease AI",
+    "soil": "Soil Intelligence",
+    "weather": "Weather Intelligence",
+    "advisor": "AI Advisor",
+    "market": "Market Intelligence",
+    "forecasting": "Demand Forecasting",
+    "inventory": "Smart Inventory",
+    "marketplace": "Marketplace",
+    "orders": "Order Management",
+    "supplyChain": "Supply Chain",
+    "expertCases": "Expert Case Queue",
+    "admin": "Admin Command",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Sign Out"
+  },
+  "landing": {
+    "badge": "AI-Powered Agricultural Intelligence Ecosystem",
+    "heroTitle": "Precision Farming, Crop Pathology & Connected Supply Chains",
+    "heroSubtitle": "AgriSphere unifies leaf disease vision, soil diagnostics, live weather advisories, multilingual AI guidance, statistical demand forecasting, and farm-to-buyer commerce in one intelligent platform.",
+    "getStarted": "Launch AgriSphere",
+    "exploreMarket": "Browse Marketplace",
+    "overviewTitle": "Solving Fragmented Agricultural Decisions",
+    "capabilitiesTitle": "Ten Interconnected Intelligence Modules",
+    "howTitle": "How AgriSphere Works End-to-End",
+    "impactTitle": "Ecosystem Impact Benchmarks (Demonstration Metrics)"
+  },
+  "auth": {
+    "loginTitle": "Welcome back to AgriSphere",
+    "registerTitle": "Create your AgriSphere account",
+    "email": "Email Address",
+    "password": "Password",
+    "fullName": "Full Name",
+    "role": "Account Role",
+    "signIn": "Sign In",
+    "createAccount": "Create Account",
+    "demoAccounts": "Instant Demo Accounts"
+  },
+  "common": {
+    "loading": "Loading AgriSphere data...",
+    "save": "Save Changes",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "exportCsv": "Export CSV",
+    "demoBadge": "Demonstration Mode",
+    "liveBadge": "Live Data",
+    "noData": "No records found yet."
+  }
+}
