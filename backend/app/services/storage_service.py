@@ -61,11 +61,12 @@ async def store_file(
         base_url = settings.STORAGE_URL.rstrip("/")
         upload_url = f"{base_url}/storage/v1/object/{settings.STORAGE_BUCKET}/{object_name}"
         headers = {
-            "Authorization": f"Bearer {token}",
             "apikey": token,
             "Content-Type": content_type,
             "x-upsert": "true",
         }
+        if token.count(".") == 2:
+            headers["Authorization"] = f"Bearer {token}"
         try:
             async with httpx.AsyncClient(timeout=20.0) as client:
                 resp = await client.post(upload_url, content=content, headers=headers)
